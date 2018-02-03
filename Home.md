@@ -3,4 +3,5 @@
 2. 定制log：120RMB(Zheng)
 3. 印刷T恤：600RMB(Zheng)
 4. 域名：11.94CAD(Zheng)
-5. 服务器：1.82CAD(Zheng)
+5. 服务器：2017.12:1.82CAD(Zheng)
+6. 服务器：2018.01:5.65CAD(Zheng)
